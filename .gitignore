@@ -1,0 +1,19 @@
+# made from your own copy of the game; never commit
+/orig/
+/gen/
+*.exe
+*.dll
+*.DLL
+*.evo
+*.tlf
+fonts.bin
+# build output
+/build/
+/run/
+/release/
+/port3ds/build/
+*.3dsx
+*.smdh
+*.elf
+*.map
+__pycache__/
