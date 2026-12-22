@@ -10,7 +10,7 @@ world ends at 2147 MY) on the 1.2 patch.
 Works on Old and New 3DS (made for the Old 3DS). Needs custom firmware with the Homebrew
 Launcher (e.g. Luma3DS).
 
-THIS PACKAGE CONTAINS NO GAME FILES. You need your own copy of Evolution (CD or GOG).
+THIS PACKAGE CONTAINS NO GAME FILES. You need your own copy of Evolution.
 
 
 Contents

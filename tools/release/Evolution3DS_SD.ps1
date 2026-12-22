@@ -19,7 +19,7 @@ function Get-Sha1([string]$Path) {
     finally { $sha.Dispose() }
 }
 
-if (-not $Game) { $Game = Read-Host 'Evolution game folder (e.g. C:\GOG Games\Evolution)' }
+if (-not $Game) { $Game = Read-Host 'Evolution game folder (e.g. C:\Games\Evolution)' }
 if (-not $SD)   { $SD   = Read-Host 'SD card root (e.g. E:\)' }
 $Game = $Game.Trim('"', ' '); $SD = $SD.Trim('"', ' ')
 if (-not (Test-Path -LiteralPath $Game -PathType Container)) { throw "Game folder not found: $Game" }
