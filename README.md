@@ -4,7 +4,7 @@ A Nintendo 3DS homebrew port of **Evolution: The Game of Intelligent Life** (Cro
 Discovery Multimedia, 1997). Guide your species from the first land animals to intelligent life, on a world whose
 continents and climate keep changing.
 
-**You need your own copy of the PC game** (CD or GOG). The program reads the game's files from the SD card and does
+**You need your own copy of the PC game**. The program reads the game's files from the SD card and does
 not run without them.
 
 <img src="docs/img/map.png" width="270"> <img src="docs/img/evolution_info.png" width="270"> <img src="docs/img/tree_of_life.png" width="270">
