@@ -9,7 +9,7 @@ include $(DEVKITARM)/3ds_rules
 APP_TITLE       := Evolution
 APP_DESCRIPTION := The Game of Intelligent Life (1997)
 APP_AUTHOR      := Tamamo-no-Bae
-# icon: own drawing (planet + tree of life)
+# icon: the game's "e" (EvolutionContinue.exe icon group 101, scaled to 48x48)
 APP_ICON        := $(TOPDIR)/icon.png
 TARGET          := evolution
 BUILD           := build

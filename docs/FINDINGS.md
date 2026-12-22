@@ -601,7 +601,7 @@ the x86 run wrote. `EVO_TRACEFN="a,b"` logs function entries. Needs Python unico
   files to run.
 - `fonts.bin` is no longer distributed: `tools/release/MakeFonts.cs` (compiled by the SD installer) makes it from the
   player's Windows. MS Sans Serif is identical to mkfonts.py's; Arial is drawn by GDI (true Windows metrics).
-- Icon: own drawing instead of the game's "e" (old one: port3ds/icon/game_icon_48.png).
+- Icon: the game's "e" (user decision; v1.0.0 briefly had an own drawing). Banner docs/img/banner.png = Evolution.dll bitmap 131.
 - Missing game files: message on the bottom screen. `plat_fatal` from the main thread used to hang on a black screen
   (it waited for the main thread to show the message).
 - Universal-DB rules: no copyrighted content in the app, real-hardware test, LLM use must be declared ("yes": commits

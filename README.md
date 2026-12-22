@@ -1,3 +1,5 @@
+<img src="docs/img/banner.png" width="480" alt="Evolution">
+
 # Evolution 3DS
 
 A Nintendo 3DS homebrew port of **Evolution: The Game of Intelligent Life** (Crossover Technologies /
@@ -68,8 +70,8 @@ You need Windows, devkitPro with 3DS support in `C:\devkitPro`, and Python 3 wit
 
 ## Credits and licence
 
-This port was written with an AI assistant (Claude): most of the code, the documentation and the icon.
+This port was written with an AI assistant (Claude): most of the code and the documentation.
 
-The source code in this repository is under the [MIT licence](LICENSE). Evolution and its code, art, sound and data
+The source code in this repository is under the [MIT licence](LICENSE). Evolution and its code, art (including the icon and logo shown here), sound and data
 belong to their rights holders and are not covered by it. This is an unofficial fan project.
 Built with [devkitPro](https://devkitpro.org) and libctru.
