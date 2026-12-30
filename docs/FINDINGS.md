@@ -606,3 +606,11 @@ the x86 run wrote. `EVO_TRACEFN="a,b"` logs function entries. Needs Python unico
   (it waited for the main thread to show the message).
 - Universal-DB rules: no copyrighted content in the app, real-hardware test, LLM use must be declared ("yes": commits
   carry a Claude co-author), and issue/PR text must be written by a person.
+
+## 23. Info window lost after B (HW report 2026-12-30)
+
+A opened Evolution Information, B went back to the map, and then neither A nor the Info menu brought it back. When the
+window exists the game (0x411FAD) only calls ShowWindow + BringWindowToTop on its frame. Windows activates an MDI child
+on that (WM_CHILDACTIVATE); our BringWindowToTop only changed the z-order, so the layout left it parked off screen.
+All info windows (species, creature list, bestiary, tree of life, living world) had it. Fixed in `H_USER32_BringWindowToTop`.
+Tests: PC `EVO_LAYOUT=3ds` runs over all window buttons, Azahar `run/at_reopen.txt`.

@@ -1402,7 +1402,20 @@ HOSTFN(H_USER32_DeferWindowPos) {
     c->eax = A(0); RET_STD(8);
 }
 HOSTFN(H_USER32_EndDeferWindowPos) { c->eax = 1; RET_STD(1); }
-HOSTFN(H_USER32_BringWindowToTop) { Wnd *w = wnd_get(A(0)); if (w) { unlink_w(w); link_top(parent_of(w), w); desktop_dirty(); } c->eax = 1; RET_STD(1); }
+/* Windows also activates the window: an MDI child gets WM_CHILDACTIVATE. The game reopens an info
+ * window that already exists this way; without it, a window sent back with B stayed parked off
+ * screen and could not be reopened (HW report 2026-12-30). */
+HOSTFN(H_USER32_BringWindowToTop) {
+    uint32_t h = A(0); Wnd *w = wnd_get(h);
+    if (w) {
+        unlink_w(w); link_top(parent_of(w), w); desktop_dirty();
+        if ((w->exstyle & 0x40) && w->visible) {
+            wnd_send(h, 0x22, 0, 0);
+            extern void layout_on_mdiactivate(uint32_t); layout_on_mdiactivate(h);   /* also when it already was the active child */
+        }
+    }
+    c->eax = 1; RET_STD(1);
+}
 HOSTFN(H_USER32_GetWindowRect) {
     Wnd *w = wnd_get(A(0));
     if (A(0) == DESKTOP_HWND || !A(0)) { prect(A(1), rc_make(0, 0, screen_w, screen_h)); c->eax = 1; RET_STD(2); return; }
